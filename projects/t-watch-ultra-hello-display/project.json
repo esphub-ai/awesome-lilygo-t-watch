@@ -1,0 +1,13 @@
+{
+  "id": "536ea41c-639e-47c9-bcd1-2bb2edb6a79d",
+  "name": "T-Watch Ultra Hello Display",
+  "description": "Draw color bands and “EspHub” on the 410 × 502 CO5300 display over quad SPI.",
+  "boards": [
+    "lilygo/t-watch-ultra"
+  ],
+  "upstream": "https://github.com/Xinyuan-LilyGO/LilyGoLib/blob/9ebd8096a10a149374b90bf933460b3a6a5e940d/examples/helloworld/helloworld.ino",
+  "tags": [
+    "example"
+  ],
+  "author_id": "lilygo"
+}
