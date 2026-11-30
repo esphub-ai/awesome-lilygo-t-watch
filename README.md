@@ -9,12 +9,11 @@ EspHub projects and firmware examples for LILYGO T-Watch series.
 | `lilygo/t-watch-s3` | LILYGO T-Watch S3 | `esp32s3` | 16 MB (Quad) | Octal |
 | `lilygo/t-watch-ultra` | LILYGO T-Watch Ultra | `esp32s3` | 16 MB (Quad) | Octal |
 
-## Projects (0)
-
-No native ESP-IDF projects yet. Arduino and UiFlow example ports are not carried in this repository; projects added here are native ESP-IDF apps that pull upstream code through FetchContent with minimal patches.
+## Projects (1)
 
 | Slug | Name | Boards | EspHub Project ID |
 |---|---|---|---|
+| [lvgl-music-demo](projects/lvgl-music-demo) | T-Watch S3 LVGL Music Demo | `lilygo/t-watch-s3` | `d4d2449d-7356-4bf6-b24c-58c4c01e8a71` |
 
 ## Local Validation & Build
 
