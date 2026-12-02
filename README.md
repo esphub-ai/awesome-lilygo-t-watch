@@ -13,7 +13,7 @@ EspHub projects and firmware examples for LILYGO T-Watch series.
 
 | Slug | Name | Boards | EspHub Project ID |
 |---|---|---|---|
-| [lvgl-music-demo](projects/lvgl-music-demo) | T-Watch S3 LVGL Music Demo | `lilygo/t-watch-s3` | `d4d2449d-7356-4bf6-b24c-58c4c01e8a71` |
+| [lvgl-music-demo](projects/lvgl-music-demo) | T-Watch S3 LVGL Music Demo | `lilygo/t-watch-s3` | `eb8458a4-2743-40bd-a471-88ccc37ee3db` |
 
 ## Local Validation & Build
 
