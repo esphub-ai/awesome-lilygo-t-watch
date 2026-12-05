@@ -2,6 +2,15 @@
 
 EspHub projects and firmware examples for LILYGO T-Watch series.
 
+## On EspHub
+
+[EspHub](https://esphub.ai) gives coding agents such as Claude Code, Codex, and Cursor MCP tools to build, wirelessly OTA-flash, roll back, and remotely access ESP32 boards. The projects in this repository are published to the EspHub catalog and can be installed over the air.
+
+- **Board pages:** [LILYGO T-Watch S3](https://esphub.ai/boards/lilygo/t-watch-s3) · [LILYGO T-Watch Ultra](https://esphub.ai/boards/lilygo/t-watch-ultra)
+- **Project pages:** [LILYGO LVGL Music Demo](https://esphub.ai/projects/lilygo-lvgl-music-demo)
+- **Compare:** [ESP32-S3 boards with display](https://esphub.ai/boards/best/esp32-s3-display) · [ESP32 boards for voice & AI assistants](https://esphub.ai/boards/best/esp32-voice-ai) · [Battery-powered ESP32 boards](https://esphub.ai/boards/best/esp32-battery)
+- **Browse:** [All LILYGO boards](https://esphub.ai/boards/lilygo) · [All ESP32 boards](https://esphub.ai/boards) · [All projects](https://esphub.ai/projects)
+
 ## Supported Boards
 
 | Board ID | Model | SoC | Flash | PSRAM |
